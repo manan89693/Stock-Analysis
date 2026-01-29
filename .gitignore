@@ -1,0 +1,15 @@
+.venv/
+.idea/
+.vscode/
+__pycache__/
+
+input_data/
+output_data/
+utils/__pycache__
+
+logs/
+extra/
+raw_data/
+
+stock_data/
+stock_logs/
